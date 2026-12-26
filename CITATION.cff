@@ -1,0 +1,128 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it together with the papers that
+  define the measures you used (listed in README.md).
+title: "fMRI complexity toolbox: voxel-wise complexity maps for MATLAB and Python"
+abstract: >-
+  Voxel-wise maps of the complexity of resting-state BOLD signals: multiscale
+  entropy (mean, slope and each scale), Lempel-Ziv complexity, generalised
+  Hurst exponent, slope of the power spectrum and standard deviation, with
+  phase-randomised surrogates, in MATLAB and Python.
+type: software
+version: 1.0.0
+date-released: "2026-12-26"
+license: BSD-3-Clause
+url: "https://precisionpsychiatry.org/tools/"
+repository-code: "https://github.com/accyang/fmri-complexity-toolbox"
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+    affiliation: >-
+      Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung
+      University and Taipei Veterans General Hospital
+keywords:
+  - fMRI
+  - resting state
+  - complexity
+  - multiscale entropy
+  - Lempel-Ziv complexity
+  - Hurst exponent
+  - surrogate data
+  - neuroimaging
+references:
+  - type: article
+    title: "Decreased resting-state brain activity complexity in schizophrenia characterized by both increased regularity and randomness"
+    authors:
+      - family-names: Yang
+        given-names: A. C.
+      - family-names: Hong
+        given-names: C.-J.
+      - family-names: Liou
+        given-names: Y.-J.
+      - family-names: Huang
+        given-names: K.-L.
+      - family-names: Huang
+        given-names: C.-C.
+      - family-names: Liu
+        given-names: M.-E.
+      - family-names: Lo
+        given-names: M.-T.
+      - family-names: Huang
+        given-names: N. E.
+      - family-names: Peng
+        given-names: C.-K.
+      - family-names: Lin
+        given-names: C.-P.
+      - family-names: Tsai
+        given-names: S.-J.
+    journal: "Human Brain Mapping"
+    year: 2015
+    volume: 36
+    issue: 6
+    start: 2174
+    end: 2186
+    doi: 10.1002/hbm.22763
+  - type: article
+    title: "Multiscale entropy analysis of complex physiologic time series"
+    authors:
+      - family-names: Costa
+        given-names: M.
+      - family-names: Goldberger
+        given-names: A. L.
+      - family-names: Peng
+        given-names: C.-K.
+    journal: "Physical Review Letters"
+    year: 2002
+    volume: 89
+    issue: 6
+    start: "068102"
+    doi: 10.1103/PhysRevLett.89.068102
+  - type: article
+    title: "Easily calculable measure for the complexity of spatiotemporal patterns"
+    authors:
+      - family-names: Kaspar
+        given-names: F.
+      - family-names: Schuster
+        given-names: H. G.
+    journal: "Physical Review A"
+    year: 1987
+    volume: 36
+    issue: 2
+    start: 842
+    end: 848
+    doi: 10.1103/PhysRevA.36.842
+  - type: article
+    title: "Long-term memories of developed and emerging markets: using the scaling analysis to characterize their stage of development"
+    authors:
+      - family-names: Di Matteo
+        given-names: T.
+      - family-names: Aste
+        given-names: T.
+      - family-names: Dacorogna
+        given-names: M. M.
+    journal: "Journal of Banking & Finance"
+    year: 2005
+    volume: 29
+    issue: 4
+    start: 827
+    end: 851
+    doi: 10.1016/j.jbankfin.2004.08.004
+  - type: article
+    title: "Testing for nonlinearity in time series: the method of surrogate data"
+    authors:
+      - family-names: Theiler
+        given-names: J.
+      - family-names: Eubank
+        given-names: S.
+      - family-names: Longtin
+        given-names: A.
+      - family-names: Galdrikian
+        given-names: B.
+      - family-names: Farmer
+        given-names: J. D.
+    journal: "Physica D: Nonlinear Phenomena"
+    year: 1992
+    volume: 58
+    start: 77
+    end: 94
+    doi: 10.1016/0167-2789(92)90102-S
